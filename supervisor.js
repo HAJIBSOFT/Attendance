@@ -1,4 +1,4 @@
-const WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxA18BKB1V00iGyROLTHV0eRmE8DQGxuSb6RjZPbezgTGhJsGf6pgnywrbdl5UrPSoTfQ/exec';
+const WEB_APP_URL = 'https://script.google.com/macros/s/AKfycby3EZXlobQ2jvk9z4zqdChV-af68_5xEO_lxMBR8ftlOoXwl0Wq6I0jRleKCeCu49gJTQ/exec';
 let scannedEmployeeID = null;
 
 document.addEventListener('DOMContentLoaded', function() {
